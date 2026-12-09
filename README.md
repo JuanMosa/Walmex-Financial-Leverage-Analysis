@@ -4,7 +4,7 @@ In this repository you can see my journey in my new case study, you can also dow
 
 ## View Live Interactive Dashboard
  [Click here to explore the live interactive dashboard on Tableau Public
- (https://public.tableau.com/app/profile/juan.moreno.sanchez/vizzes)
+ (https://public.tableau.com/app/profile/juan.moreno.sanchez/viz/WALMEXDASHBOARD/Dashboard1)
 
  ---
 
